@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #0E0E14;
+    color: #F4F4F8;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  }
+
+  input[type="range"] {
+    accent-color: #8B7CFF;
+  }
+}
+
+/* Custom thin dark scrollbar for timeline and chip strips */
+.no-scrollbar::-webkit-scrollbar {
+  height: 4px;
+  width: 4px;
+}
+.no-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.no-scrollbar::-webkit-scrollbar-thumb {
+  background: rgba(139, 124, 255, 0.3);
+  border-radius: 9999px;
+}

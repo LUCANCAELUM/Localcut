@@ -1,0 +1,5 @@
+{
+  "name": "LocalCut",
+  "description": "Offline browser video editor with multi-clip timeline, live color looks, motion effects, text and emoji overlays, audio mixing, and client-side video export.",
+  "requestFramePermissions": []
+}
